@@ -21,6 +21,8 @@ android {
 }
 
 dependencies {
+    implementation(project(":javalibrary"))
+
     implementation(libs.appcompat)
     implementation(libs.material)
     testImplementation(libs.junit)

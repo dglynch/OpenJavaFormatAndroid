@@ -33,6 +33,8 @@ android {
 }
 
 dependencies {
+    implementation(project(":androidlibrary"))
+
     implementation(libs.activity.ktx)
     implementation(libs.appcompat)
     implementation(libs.constraintlayout)
