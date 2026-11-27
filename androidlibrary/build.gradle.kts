@@ -1,5 +1,7 @@
 plugins {
     alias(libs.plugins.android.library)
+    alias(libs.plugins.spotless)
+    alias(libs.plugins.open.java.format)
 }
 
 android {
