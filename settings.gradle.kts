@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "OpenJavaFormatAndroid"
 include(":app")
+include(":androidlibrary")
