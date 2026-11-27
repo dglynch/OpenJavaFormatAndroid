@@ -26,4 +26,11 @@ public class MainActivity extends AppCompatActivity {
         TextView greetingText = findViewById(R.id.greeting);
         greetingText.setText(greeting);
     }
+
+    private     String   uglyFormattedCode
+                              (
+
+            ) {
+return "Is completely allowed here"     ;
+        } // this passes both spotlessCheck and formatDiff!
 }

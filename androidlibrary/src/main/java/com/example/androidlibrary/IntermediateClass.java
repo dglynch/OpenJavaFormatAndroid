@@ -7,4 +7,11 @@ public class IntermediateClass {
         MyClass myClass = new MyClass();
         return myClass.getGreeting();
     }
+
+    private     String   uglyFormattedCode
+            (
+
+            ) {
+        return "Is completely allowed here"     ;
+    } // this passes both spotlessCheck and formatDiff!
 }
